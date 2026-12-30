@@ -1,0 +1,6 @@
+# Text files are stored with LF line endings, and checked out with them.
+* text=auto eol=lf
+
+# Published packs and their index are served byte for byte; Git never
+# converts them.
+packs/*.json -text

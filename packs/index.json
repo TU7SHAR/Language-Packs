@@ -1,0 +1,1178 @@
+{
+  "format": 1,
+  "about": "Language packs of the Photo Resizer Compressor app. A file in this folder never changes and is never deleted; the app accepts it only with the size and SHA-256 its own catalogue gives.",
+  "languages": [
+    {
+      "code": "af",
+      "english": "Afrikaans",
+      "native": "Afrikaans",
+      "file": "af-c4bddee8.json",
+      "bytes": 28351,
+      "sha256": "c4bddee802320a989d1fd54edaffe938f710acecd4fcf6c8187b22e9dadfbacf",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "am",
+      "english": "Amharic",
+      "native": "አማርኛ",
+      "file": "am-aad3b57d.json",
+      "bytes": 40182,
+      "sha256": "aad3b57d19049f45bd23d42ebd75209482b5154c9c5e5ad60fe723920fa6f869",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "ar",
+      "english": "Arabic",
+      "native": "العربية",
+      "file": "ar-ac612994.json",
+      "bytes": 38069,
+      "sha256": "ac612994e5864c6d5589363a690ec495bdc7d1bc99f20b1edaebb944a2602dcb",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "as",
+      "english": "Assamese",
+      "native": "অসমীয়া",
+      "file": "as-7b4533a9.json",
+      "bytes": 53026,
+      "sha256": "7b4533a935fcea385645d157af33fae38ad9abb993293888a38b2f360c625e25",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "az",
+      "english": "Azerbaijani",
+      "native": "Azərbaycan dili",
+      "file": "az-41833009.json",
+      "bytes": 30245,
+      "sha256": "41833009eea8c0ffc42f1508a3a891385434e5772b662a6687b76cdafb06f7f6",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "be",
+      "english": "Belarusian",
+      "native": "Беларуская",
+      "file": "be-8bc66ed9.json",
+      "bytes": 44866,
+      "sha256": "8bc66ed90592f4c066a9ecd9bda56d9a3c4aa225b1e710b01454d2a4f99f5fbe",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "bg",
+      "english": "Bulgarian",
+      "native": "Български",
+      "file": "bg-ebe61fd5.json",
+      "bytes": 44667,
+      "sha256": "ebe61fd548ab6158b11111c5fc3a048668e8547ff7114c59e6672c23ba7c6e08",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "bn",
+      "english": "Bengali",
+      "native": "বাংলা",
+      "file": "bn-10556181.json",
+      "bytes": 52970,
+      "sha256": "105561812d308c42613ccf80e9f4a6e317fa70f3ea6a84a24ab78044289e2466",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "bo",
+      "english": "Tibetan",
+      "native": "བོད་སྐད་",
+      "file": "bo-4a1a27e4.json",
+      "bytes": 59541,
+      "sha256": "4a1a27e4ed6c786077f1c3518817ba94bbbd948cd07efb77548e6ad7c1f51929",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "bs",
+      "english": "Bosnian",
+      "native": "Bosanski",
+      "file": "bs-56a744ac.json",
+      "bytes": 29416,
+      "sha256": "56a744acd1ed259974fb5ca1a70684ebb4cb3d2ae4f5312875c5794d74263ff7",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "ca",
+      "english": "Catalan",
+      "native": "Català",
+      "file": "ca-1c415f26.json",
+      "bytes": 29850,
+      "sha256": "1c415f26325445a7d1ba418d8cc04f0791b3087c0547d620ff8bf46a15a05451",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "cs",
+      "english": "Czech",
+      "native": "Čeština",
+      "file": "cs-5991c829.json",
+      "bytes": 29430,
+      "sha256": "5991c8298a80dfde429f010111b3864321c6f43741c92c2e02f725fa384e50e7",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "cy",
+      "english": "Welsh",
+      "native": "Cymraeg",
+      "file": "cy-543f2b0e.json",
+      "bytes": 28730,
+      "sha256": "543f2b0ec40e3dfb71562af4b0499abfc319cdbbe73147ae8ef3674f81979994",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "da",
+      "english": "Danish",
+      "native": "Dansk",
+      "file": "da-bf28f755.json",
+      "bytes": 28083,
+      "sha256": "bf28f7550ba9bf99c6426cea0929dcc70e5712e37878cc8f47560b10e7df5ca3",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "de",
+      "english": "German",
+      "native": "Deutsch",
+      "file": "de-1f0f11b9.json",
+      "bytes": 30581,
+      "sha256": "1f0f11b9bb2e7aed35789416631142d276be0730221f4a6bb54a1c4fe58aea7e",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "el",
+      "english": "Greek",
+      "native": "Ελληνικά",
+      "file": "el-b8beeb1e.json",
+      "bytes": 49291,
+      "sha256": "b8beeb1ef98e9060c964eb9f13a2f18469f93dd6dd8cbc91bba774a9c8df6012",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "es",
+      "english": "Spanish",
+      "native": "Español",
+      "file": "es-844fe4ef.json",
+      "bytes": 29488,
+      "sha256": "844fe4efc4513c042f4ebd7d23e35f24bc17d9ad3f97c996f56133c8ab51638e",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "et",
+      "english": "Estonian",
+      "native": "Eesti",
+      "file": "et-71638cbb.json",
+      "bytes": 27992,
+      "sha256": "71638cbbcf9a079b52f1be818e2f2e9b92d7958453e123c18755f9ef2a8b8f7e",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "eu",
+      "english": "Basque",
+      "native": "Euskara",
+      "file": "eu-778c09ad.json",
+      "bytes": 30116,
+      "sha256": "778c09adb908681246f87a91ccb36f6591ae009fd70a6d27ada0df341a4e1169",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "fa",
+      "english": "Persian",
+      "native": "فارسی",
+      "file": "fa-fc234aef.json",
+      "bytes": 40372,
+      "sha256": "fc234aef140af4fcc05ffdf0e32366198058ef6bf69600788d60c8448752d63d",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "fi",
+      "english": "Finnish",
+      "native": "Suomi",
+      "file": "fi-1e4bcab3.json",
+      "bytes": 29064,
+      "sha256": "1e4bcab3ef7b13f18b0afc1a7f1fff4280a0ac345df38261e25862d19e776ae6",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "fil",
+      "english": "Filipino",
+      "native": "Filipino",
+      "file": "fil-bc6e25f0.json",
+      "bytes": 30411,
+      "sha256": "bc6e25f0497947d9381f9935ed115c8a548ce1aa3f36f4cba96c1b5fc46621a3",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "fr",
+      "english": "French",
+      "native": "Français",
+      "file": "fr-aca9b8eb.json",
+      "bytes": 32398,
+      "sha256": "aca9b8eb0e72288cb069ca5abedfc47bae7bdf42187e30ebc571b3855d54135a",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "ga",
+      "english": "Irish",
+      "native": "Gaeilge",
+      "file": "ga-a0513954.json",
+      "bytes": 31884,
+      "sha256": "a05139544fda7a9fe99cccc22f40c71c84243c901f7789f19c15a358dd48f305",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "gl",
+      "english": "Galician",
+      "native": "Galego",
+      "file": "gl-5b847c2d.json",
+      "bytes": 29186,
+      "sha256": "5b847c2d03d2a5d11fb7467ecb5fffe5efdde0b518e76d01b433e9d85d9c5f32",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "gu",
+      "english": "Gujarati",
+      "native": "ગુજરાતી",
+      "file": "gu-a11556df.json",
+      "bytes": 52413,
+      "sha256": "a11556dfbdb8b67c64921373e2f66a30f1f130faacd963e21c55e7b87163301f",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "he",
+      "english": "Hebrew",
+      "native": "עברית",
+      "file": "he-619d5f1a.json",
+      "bytes": 36453,
+      "sha256": "619d5f1a45658e2e088af36c6da26e44d542be60446921b8d3c5927ce4316caa",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "hi",
+      "english": "Hindi",
+      "native": "हिन्दी",
+      "file": "hi-5f518fa2.json",
+      "bytes": 51871,
+      "sha256": "5f518fa2a3e5605f4213427d7f9fc3b03b506eae69d0d11bd977653c34c7ea96",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "hr",
+      "english": "Croatian",
+      "native": "Hrvatski",
+      "file": "hr-047d6842.json",
+      "bytes": 29448,
+      "sha256": "047d684271e4f9d4c58c0c03fbb0ad3e0f49c1daee66d2edcbd105ace1669eea",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "hu",
+      "english": "Hungarian",
+      "native": "Magyar",
+      "file": "hu-d6763e9a.json",
+      "bytes": 31360,
+      "sha256": "d6763e9ab9a81bc09fd050e825db84c321ab3db7a459b82774a32655ef7f37e4",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "hy",
+      "english": "Armenian",
+      "native": "Հայերեն",
+      "file": "hy-7a56a91a.json",
+      "bytes": 45427,
+      "sha256": "7a56a91a9fef0b177bb0e94701a2480898ae4994bc7c0923310e377c817656bd",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "id",
+      "english": "Indonesian",
+      "native": "Bahasa Indonesia",
+      "file": "id-b0c9b97e.json",
+      "bytes": 28098,
+      "sha256": "b0c9b97ec76233e44d9910d3ee953ae1c11532031cdbd6ecd1a6a24b513f5a65",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "is",
+      "english": "Icelandic",
+      "native": "Íslenska",
+      "file": "is-7f636db4.json",
+      "bytes": 29552,
+      "sha256": "7f636db4115c9dda57c89dd2010ee449688733469bb49d8aea1647d20a359b49",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "it",
+      "english": "Italian",
+      "native": "Italiano",
+      "file": "it-c0bb785c.json",
+      "bytes": 29610,
+      "sha256": "c0bb785c46409c1c3fec3a9e2c762e391425168ae5ea2bcaa16202b083f8e2e7",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "ja",
+      "english": "Japanese",
+      "native": "日本語",
+      "file": "ja-acd9834f.json",
+      "bytes": 35807,
+      "sha256": "acd9834f4e575c7c3120fd8c0ac2245610b1788c0e2c39917b4dba71a77346ce",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "ka",
+      "english": "Georgian",
+      "native": "ქართული",
+      "file": "ka-acc8aaa9.json",
+      "bytes": 57481,
+      "sha256": "acc8aaa9665c24b88b9a36cf8bb46618102bc63daa97cf3004df4bd54f6c7033",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "kk",
+      "english": "Kazakh",
+      "native": "Қазақ тілі",
+      "file": "kk-2a1a95b6.json",
+      "bytes": 43456,
+      "sha256": "2a1a95b63147eb2f9adc4e5a4b3011725f28c40a2529d0aae8ee28e41c4cd2b6",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "km",
+      "english": "Khmer",
+      "native": "ខ្មែរ",
+      "file": "km-84ec26ed.json",
+      "bytes": 59435,
+      "sha256": "84ec26edb3beb936db7ac24b759eb39e63eff97d81bd19753b0852f35c23870a",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "kn",
+      "english": "Kannada",
+      "native": "ಕನ್ನಡ",
+      "file": "kn-31be7246.json",
+      "bytes": 60774,
+      "sha256": "31be72464413b4dd06d6c63423d9507a71db168ac6fb85d0bf3f644033411883",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "ko",
+      "english": "Korean",
+      "native": "한국어",
+      "file": "ko-e5db5910.json",
+      "bytes": 31871,
+      "sha256": "e5db5910158efcdbeb2af981dc36017ff16109b1b4e66a5fc681460e26f334b6",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "ky",
+      "english": "Kyrgyz",
+      "native": "Кыргызча",
+      "file": "ky-332b955d.json",
+      "bytes": 44058,
+      "sha256": "332b955d3f0b6f517b05c0062c9a852c8e8ecbb3ad6c7ce00606dd3c09edda0d",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "lo",
+      "english": "Lao",
+      "native": "ລາວ",
+      "file": "lo-214435e1.json",
+      "bytes": 51853,
+      "sha256": "214435e1ac4514832bc18d5fd6a23d1c1ec42f6efacb7a88c37c2967a0f07a0c",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "lt",
+      "english": "Lithuanian",
+      "native": "Lietuvių",
+      "file": "lt-466cc559.json",
+      "bytes": 30261,
+      "sha256": "466cc559c406aa84e5c8fc37636c1c01f04c3ee59f3f0bda5a4832fdd4bd1557",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "lv",
+      "english": "Latvian",
+      "native": "Latviešu",
+      "file": "lv-e3f98ae5.json",
+      "bytes": 29805,
+      "sha256": "e3f98ae54d1402e277b3d62325dfe0c696977d615bffd1d7c4ff894354644815",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "mk",
+      "english": "Macedonian",
+      "native": "Македонски",
+      "file": "mk-62688b17.json",
+      "bytes": 46399,
+      "sha256": "62688b17e3c4e760146eaafcd58994413dc537906a565a33823e695bef31a704",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "ml",
+      "english": "Malayalam",
+      "native": "മലയാളം",
+      "file": "ml-266c2b16.json",
+      "bytes": 65384,
+      "sha256": "266c2b16146cc32e944df87bb7b11da780c958ee00c52e2c0289a2de9f85373f",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "mn",
+      "english": "Mongolian",
+      "native": "Монгол",
+      "file": "mn-3ac0a211.json",
+      "bytes": 43041,
+      "sha256": "3ac0a2118c888adfece703378c4805eb4a25c80528427c730dd44807212de1eb",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "mr",
+      "english": "Marathi",
+      "native": "मराठी",
+      "file": "mr-7e0292cf.json",
+      "bytes": 53986,
+      "sha256": "7e0292cf0890d4559415ff41e1f7c7e31cf78c612f6c53937071f15a345b5a47",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "ms",
+      "english": "Malay",
+      "native": "Bahasa Melayu",
+      "file": "ms-9130c5d5.json",
+      "bytes": 28888,
+      "sha256": "9130c5d58342ac4a1a7ee89b1e49fd2b7a58269044cc6902247ce9b57fe35804",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "my",
+      "english": "Burmese",
+      "native": "မြန်မာ",
+      "file": "my-870d3dcf.json",
+      "bytes": 67337,
+      "sha256": "870d3dcf13f3257d03e747ea7dfc1715ba90bf705506d89ded0ebd8acdd9b2df",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "nb",
+      "english": "Norwegian Bokmål",
+      "native": "Norsk bokmål",
+      "file": "nb-6b0e0dd6.json",
+      "bytes": 28129,
+      "sha256": "6b0e0dd6fe9b2d930d9e42b82ad0d7bb11d59f264020b384fa720019b500dee9",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "ne",
+      "english": "Nepali",
+      "native": "नेपाली",
+      "file": "ne-eca086a6.json",
+      "bytes": 57616,
+      "sha256": "eca086a6bbbf6fb3526015bd19bd96cc689bbb7fbce45d424f6083fd0ab0a44b",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "nl",
+      "english": "Dutch",
+      "native": "Nederlands",
+      "file": "nl-079e387d.json",
+      "bytes": 29792,
+      "sha256": "079e387ded898c9bc2847a29cdd3bfd5e918601c0d5529d736f4f2c8b4784125",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "or",
+      "english": "Odia",
+      "native": "ଓଡ଼ିଆ",
+      "file": "or-9ff5c050.json",
+      "bytes": 56794,
+      "sha256": "9ff5c05050322edae5b2ab4c048cd0266efc2183b075e2bbec3747a3c19e4b5d",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "pa",
+      "english": "Punjabi",
+      "native": "ਪੰਜਾਬੀ",
+      "file": "pa-e13fb89c.json",
+      "bytes": 55680,
+      "sha256": "e13fb89cc151b44f1ee238e290de3cf79c91ea0f915676c2014a1e3a6c5d7fa1",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "pl",
+      "english": "Polish",
+      "native": "Polski",
+      "file": "pl-c1263a6f.json",
+      "bytes": 30272,
+      "sha256": "c1263a6f9a7c3a1ce8b4577dcc938d8fa720f8519db4ca7445dbd6b26a8ebd1b",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "pt",
+      "english": "Portuguese (Brazil)",
+      "native": "Português (Brasil)",
+      "file": "pt-4c46518c.json",
+      "bytes": 29258,
+      "sha256": "4c46518caafec5dfdeb532bc7f2d6a2aee31ea40fd956bfe6ea0d88af016aad7",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "ro",
+      "english": "Romanian",
+      "native": "Română",
+      "file": "ro-040cbc2a.json",
+      "bytes": 31450,
+      "sha256": "040cbc2a524c8a36912e67eaeca4173d816f05484d4c3940340ffe7419aa9484",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "ru",
+      "english": "Russian",
+      "native": "Русский",
+      "file": "ru-86512846.json",
+      "bytes": 45826,
+      "sha256": "86512846a6259c5a4154e847beff0a03c424c501c26586728bf2bd4e4ce8ea2b",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "si",
+      "english": "Sinhala",
+      "native": "සිංහල",
+      "file": "si-2d6161b0.json",
+      "bytes": 56598,
+      "sha256": "2d6161b0d229f1f82de42bdac66d48ff84b0a4a7d5a8e7b59e8beccbb64597e0",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "sk",
+      "english": "Slovak",
+      "native": "Slovenčina",
+      "file": "sk-f786cce3.json",
+      "bytes": 29594,
+      "sha256": "f786cce38eddab106b67b4c2b918e1ef8dc3b44c4d4683694a2ebe3208633c40",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "sl",
+      "english": "Slovenian",
+      "native": "Slovenščina",
+      "file": "sl-75098947.json",
+      "bytes": 29465,
+      "sha256": "750989470e7da102d6677e67cd9bac8aefd53ccec2075cda894a000b237d4986",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "sq",
+      "english": "Albanian",
+      "native": "Shqip",
+      "file": "sq-79afa7fd.json",
+      "bytes": 29890,
+      "sha256": "79afa7fdbf6ab109892fe912f5a40eabd1637eea342ff2d09395857678ade857",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "sr",
+      "english": "Serbian",
+      "native": "Српски",
+      "file": "sr-db87806b.json",
+      "bytes": 44828,
+      "sha256": "db87806babe2a423262bc902d9458b44ef82a568beaec1ba4974675fc47e85f6",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "sv",
+      "english": "Swedish",
+      "native": "Svenska",
+      "file": "sv-dab78612.json",
+      "bytes": 28862,
+      "sha256": "dab78612d80a1647b97aa554236a98c5d3986f1f31bee8d4d753f85337afc2f6",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "sw",
+      "english": "Swahili",
+      "native": "Kiswahili",
+      "file": "sw-c6eef643.json",
+      "bytes": 28409,
+      "sha256": "c6eef6432c13c9a3866552d59960651bea69506e83b6f41eafb987e940bdec1e",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "ta",
+      "english": "Tamil",
+      "native": "தமிழ்",
+      "file": "ta-838a7097.json",
+      "bytes": 67326,
+      "sha256": "838a709709114372193aa8c4302d8448ea33d9855e14e3671a120abe86697ed9",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "te",
+      "english": "Telugu",
+      "native": "తెలుగు",
+      "file": "te-3eaa703e.json",
+      "bytes": 59889,
+      "sha256": "3eaa703e1e5eaef10db997e8fcb22ea37cea94dc2d7a7047536bb21ef1dde720",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "th",
+      "english": "Thai",
+      "native": "ไทย",
+      "file": "th-530c3a92.json",
+      "bytes": 54774,
+      "sha256": "530c3a921e2662068fb64654a285ec6ccf538182a27667efbcc48c406cb3351a",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "tr",
+      "english": "Turkish",
+      "native": "Türkçe",
+      "file": "tr-c3858b02.json",
+      "bytes": 29740,
+      "sha256": "c3858b02c27d06f84ed6b5bf88fa42f1569b3ddfc23095dc1625d619aace91e9",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "ug",
+      "english": "Uyghur",
+      "native": "ئۇيغۇرچە",
+      "file": "ug-4a248f85.json",
+      "bytes": 44450,
+      "sha256": "4a248f858299e5d99cb8c0649ce14775d80379fddbb2e69a387a272d5406494c",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "uk",
+      "english": "Ukrainian",
+      "native": "Українська",
+      "file": "uk-25d42dd9.json",
+      "bytes": 44969,
+      "sha256": "25d42dd9708d1983f31034ce9c19883dbc2f7332c301d6f98c5217988b110446",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "ur",
+      "english": "Urdu",
+      "native": "اردو",
+      "file": "ur-c79e2628.json",
+      "bytes": 41267,
+      "sha256": "c79e26280b51ec2f8a30c5119a391c48a0390089642868e1b69e3e61d8d8e249",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "uz",
+      "english": "Uzbek",
+      "native": "Oʻzbekcha",
+      "file": "uz-d2f9d718.json",
+      "bytes": 29793,
+      "sha256": "d2f9d71800bba141f76b43de4f2e941d30ab052ad30d807f53c7e1f1b1615f99",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "vi",
+      "english": "Vietnamese",
+      "native": "Tiếng Việt",
+      "file": "vi-48179e58.json",
+      "bytes": 33147,
+      "sha256": "48179e582db887c96efc7248f01316fe136c2d0bddfa29aa499978ff00842517",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "zh",
+      "english": "Chinese (Simplified)",
+      "native": "简体中文",
+      "file": "zh-209c2142.json",
+      "bytes": 26581,
+      "sha256": "209c2142d926323d82cdb84c39ba31d4cd335dbb2bcab639431dccc2b74c2d0b",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "zh-Hant",
+      "english": "Chinese (Traditional)",
+      "native": "繁體中文",
+      "file": "zh-Hant-6baa2ab8.json",
+      "bytes": 26879,
+      "sha256": "6baa2ab888ac59c51f9e33b8fcbe36fb09b119e78277134a8210e6d2d12a8309",
+      "coverage": 100,
+      "reviewed": false
+    },
+    {
+      "code": "zu",
+      "english": "Zulu",
+      "native": "isiZulu",
+      "file": "zu-6daf72d5.json",
+      "bytes": 30155,
+      "sha256": "6daf72d5d9b826c6a8ffb96b931f13bc29583b6dcba4837c410c887edec668ac",
+      "coverage": 100,
+      "reviewed": false
+    }
+  ],
+  "published": [
+    {
+      "file": "af-c4bddee8.json",
+      "bytes": 28351,
+      "sha256": "c4bddee802320a989d1fd54edaffe938f710acecd4fcf6c8187b22e9dadfbacf"
+    },
+    {
+      "file": "am-aad3b57d.json",
+      "bytes": 40182,
+      "sha256": "aad3b57d19049f45bd23d42ebd75209482b5154c9c5e5ad60fe723920fa6f869"
+    },
+    {
+      "file": "ar-ac612994.json",
+      "bytes": 38069,
+      "sha256": "ac612994e5864c6d5589363a690ec495bdc7d1bc99f20b1edaebb944a2602dcb"
+    },
+    {
+      "file": "as-7b4533a9.json",
+      "bytes": 53026,
+      "sha256": "7b4533a935fcea385645d157af33fae38ad9abb993293888a38b2f360c625e25"
+    },
+    {
+      "file": "az-41833009.json",
+      "bytes": 30245,
+      "sha256": "41833009eea8c0ffc42f1508a3a891385434e5772b662a6687b76cdafb06f7f6"
+    },
+    {
+      "file": "be-8bc66ed9.json",
+      "bytes": 44866,
+      "sha256": "8bc66ed90592f4c066a9ecd9bda56d9a3c4aa225b1e710b01454d2a4f99f5fbe"
+    },
+    {
+      "file": "bg-ebe61fd5.json",
+      "bytes": 44667,
+      "sha256": "ebe61fd548ab6158b11111c5fc3a048668e8547ff7114c59e6672c23ba7c6e08"
+    },
+    {
+      "file": "bn-10556181.json",
+      "bytes": 52970,
+      "sha256": "105561812d308c42613ccf80e9f4a6e317fa70f3ea6a84a24ab78044289e2466"
+    },
+    {
+      "file": "bo-4a1a27e4.json",
+      "bytes": 59541,
+      "sha256": "4a1a27e4ed6c786077f1c3518817ba94bbbd948cd07efb77548e6ad7c1f51929"
+    },
+    {
+      "file": "bs-56a744ac.json",
+      "bytes": 29416,
+      "sha256": "56a744acd1ed259974fb5ca1a70684ebb4cb3d2ae4f5312875c5794d74263ff7"
+    },
+    {
+      "file": "ca-1c415f26.json",
+      "bytes": 29850,
+      "sha256": "1c415f26325445a7d1ba418d8cc04f0791b3087c0547d620ff8bf46a15a05451"
+    },
+    {
+      "file": "cs-5991c829.json",
+      "bytes": 29430,
+      "sha256": "5991c8298a80dfde429f010111b3864321c6f43741c92c2e02f725fa384e50e7"
+    },
+    {
+      "file": "cy-543f2b0e.json",
+      "bytes": 28730,
+      "sha256": "543f2b0ec40e3dfb71562af4b0499abfc319cdbbe73147ae8ef3674f81979994"
+    },
+    {
+      "file": "da-bf28f755.json",
+      "bytes": 28083,
+      "sha256": "bf28f7550ba9bf99c6426cea0929dcc70e5712e37878cc8f47560b10e7df5ca3"
+    },
+    {
+      "file": "de-1f0f11b9.json",
+      "bytes": 30581,
+      "sha256": "1f0f11b9bb2e7aed35789416631142d276be0730221f4a6bb54a1c4fe58aea7e"
+    },
+    {
+      "file": "el-b8beeb1e.json",
+      "bytes": 49291,
+      "sha256": "b8beeb1ef98e9060c964eb9f13a2f18469f93dd6dd8cbc91bba774a9c8df6012"
+    },
+    {
+      "file": "es-844fe4ef.json",
+      "bytes": 29488,
+      "sha256": "844fe4efc4513c042f4ebd7d23e35f24bc17d9ad3f97c996f56133c8ab51638e"
+    },
+    {
+      "file": "et-71638cbb.json",
+      "bytes": 27992,
+      "sha256": "71638cbbcf9a079b52f1be818e2f2e9b92d7958453e123c18755f9ef2a8b8f7e"
+    },
+    {
+      "file": "eu-778c09ad.json",
+      "bytes": 30116,
+      "sha256": "778c09adb908681246f87a91ccb36f6591ae009fd70a6d27ada0df341a4e1169"
+    },
+    {
+      "file": "fa-fc234aef.json",
+      "bytes": 40372,
+      "sha256": "fc234aef140af4fcc05ffdf0e32366198058ef6bf69600788d60c8448752d63d"
+    },
+    {
+      "file": "fi-1e4bcab3.json",
+      "bytes": 29064,
+      "sha256": "1e4bcab3ef7b13f18b0afc1a7f1fff4280a0ac345df38261e25862d19e776ae6"
+    },
+    {
+      "file": "fil-bc6e25f0.json",
+      "bytes": 30411,
+      "sha256": "bc6e25f0497947d9381f9935ed115c8a548ce1aa3f36f4cba96c1b5fc46621a3"
+    },
+    {
+      "file": "fr-aca9b8eb.json",
+      "bytes": 32398,
+      "sha256": "aca9b8eb0e72288cb069ca5abedfc47bae7bdf42187e30ebc571b3855d54135a"
+    },
+    {
+      "file": "ga-a0513954.json",
+      "bytes": 31884,
+      "sha256": "a05139544fda7a9fe99cccc22f40c71c84243c901f7789f19c15a358dd48f305"
+    },
+    {
+      "file": "gl-5b847c2d.json",
+      "bytes": 29186,
+      "sha256": "5b847c2d03d2a5d11fb7467ecb5fffe5efdde0b518e76d01b433e9d85d9c5f32"
+    },
+    {
+      "file": "gu-a11556df.json",
+      "bytes": 52413,
+      "sha256": "a11556dfbdb8b67c64921373e2f66a30f1f130faacd963e21c55e7b87163301f"
+    },
+    {
+      "file": "he-619d5f1a.json",
+      "bytes": 36453,
+      "sha256": "619d5f1a45658e2e088af36c6da26e44d542be60446921b8d3c5927ce4316caa"
+    },
+    {
+      "file": "hi-5f518fa2.json",
+      "bytes": 51871,
+      "sha256": "5f518fa2a3e5605f4213427d7f9fc3b03b506eae69d0d11bd977653c34c7ea96"
+    },
+    {
+      "file": "hr-047d6842.json",
+      "bytes": 29448,
+      "sha256": "047d684271e4f9d4c58c0c03fbb0ad3e0f49c1daee66d2edcbd105ace1669eea"
+    },
+    {
+      "file": "hu-d6763e9a.json",
+      "bytes": 31360,
+      "sha256": "d6763e9ab9a81bc09fd050e825db84c321ab3db7a459b82774a32655ef7f37e4"
+    },
+    {
+      "file": "hy-7a56a91a.json",
+      "bytes": 45427,
+      "sha256": "7a56a91a9fef0b177bb0e94701a2480898ae4994bc7c0923310e377c817656bd"
+    },
+    {
+      "file": "id-b0c9b97e.json",
+      "bytes": 28098,
+      "sha256": "b0c9b97ec76233e44d9910d3ee953ae1c11532031cdbd6ecd1a6a24b513f5a65"
+    },
+    {
+      "file": "is-7f636db4.json",
+      "bytes": 29552,
+      "sha256": "7f636db4115c9dda57c89dd2010ee449688733469bb49d8aea1647d20a359b49"
+    },
+    {
+      "file": "it-c0bb785c.json",
+      "bytes": 29610,
+      "sha256": "c0bb785c46409c1c3fec3a9e2c762e391425168ae5ea2bcaa16202b083f8e2e7"
+    },
+    {
+      "file": "ja-acd9834f.json",
+      "bytes": 35807,
+      "sha256": "acd9834f4e575c7c3120fd8c0ac2245610b1788c0e2c39917b4dba71a77346ce"
+    },
+    {
+      "file": "ka-acc8aaa9.json",
+      "bytes": 57481,
+      "sha256": "acc8aaa9665c24b88b9a36cf8bb46618102bc63daa97cf3004df4bd54f6c7033"
+    },
+    {
+      "file": "kk-2a1a95b6.json",
+      "bytes": 43456,
+      "sha256": "2a1a95b63147eb2f9adc4e5a4b3011725f28c40a2529d0aae8ee28e41c4cd2b6"
+    },
+    {
+      "file": "km-84ec26ed.json",
+      "bytes": 59435,
+      "sha256": "84ec26edb3beb936db7ac24b759eb39e63eff97d81bd19753b0852f35c23870a"
+    },
+    {
+      "file": "kn-31be7246.json",
+      "bytes": 60774,
+      "sha256": "31be72464413b4dd06d6c63423d9507a71db168ac6fb85d0bf3f644033411883"
+    },
+    {
+      "file": "ko-e5db5910.json",
+      "bytes": 31871,
+      "sha256": "e5db5910158efcdbeb2af981dc36017ff16109b1b4e66a5fc681460e26f334b6"
+    },
+    {
+      "file": "ky-332b955d.json",
+      "bytes": 44058,
+      "sha256": "332b955d3f0b6f517b05c0062c9a852c8e8ecbb3ad6c7ce00606dd3c09edda0d"
+    },
+    {
+      "file": "lo-214435e1.json",
+      "bytes": 51853,
+      "sha256": "214435e1ac4514832bc18d5fd6a23d1c1ec42f6efacb7a88c37c2967a0f07a0c"
+    },
+    {
+      "file": "lt-466cc559.json",
+      "bytes": 30261,
+      "sha256": "466cc559c406aa84e5c8fc37636c1c01f04c3ee59f3f0bda5a4832fdd4bd1557"
+    },
+    {
+      "file": "lv-e3f98ae5.json",
+      "bytes": 29805,
+      "sha256": "e3f98ae54d1402e277b3d62325dfe0c696977d615bffd1d7c4ff894354644815"
+    },
+    {
+      "file": "mk-62688b17.json",
+      "bytes": 46399,
+      "sha256": "62688b17e3c4e760146eaafcd58994413dc537906a565a33823e695bef31a704"
+    },
+    {
+      "file": "ml-266c2b16.json",
+      "bytes": 65384,
+      "sha256": "266c2b16146cc32e944df87bb7b11da780c958ee00c52e2c0289a2de9f85373f"
+    },
+    {
+      "file": "mn-3ac0a211.json",
+      "bytes": 43041,
+      "sha256": "3ac0a2118c888adfece703378c4805eb4a25c80528427c730dd44807212de1eb"
+    },
+    {
+      "file": "mr-7e0292cf.json",
+      "bytes": 53986,
+      "sha256": "7e0292cf0890d4559415ff41e1f7c7e31cf78c612f6c53937071f15a345b5a47"
+    },
+    {
+      "file": "ms-9130c5d5.json",
+      "bytes": 28888,
+      "sha256": "9130c5d58342ac4a1a7ee89b1e49fd2b7a58269044cc6902247ce9b57fe35804"
+    },
+    {
+      "file": "my-870d3dcf.json",
+      "bytes": 67337,
+      "sha256": "870d3dcf13f3257d03e747ea7dfc1715ba90bf705506d89ded0ebd8acdd9b2df"
+    },
+    {
+      "file": "nb-6b0e0dd6.json",
+      "bytes": 28129,
+      "sha256": "6b0e0dd6fe9b2d930d9e42b82ad0d7bb11d59f264020b384fa720019b500dee9"
+    },
+    {
+      "file": "ne-eca086a6.json",
+      "bytes": 57616,
+      "sha256": "eca086a6bbbf6fb3526015bd19bd96cc689bbb7fbce45d424f6083fd0ab0a44b"
+    },
+    {
+      "file": "nl-079e387d.json",
+      "bytes": 29792,
+      "sha256": "079e387ded898c9bc2847a29cdd3bfd5e918601c0d5529d736f4f2c8b4784125"
+    },
+    {
+      "file": "or-9ff5c050.json",
+      "bytes": 56794,
+      "sha256": "9ff5c05050322edae5b2ab4c048cd0266efc2183b075e2bbec3747a3c19e4b5d"
+    },
+    {
+      "file": "pa-e13fb89c.json",
+      "bytes": 55680,
+      "sha256": "e13fb89cc151b44f1ee238e290de3cf79c91ea0f915676c2014a1e3a6c5d7fa1"
+    },
+    {
+      "file": "pl-c1263a6f.json",
+      "bytes": 30272,
+      "sha256": "c1263a6f9a7c3a1ce8b4577dcc938d8fa720f8519db4ca7445dbd6b26a8ebd1b"
+    },
+    {
+      "file": "pt-4c46518c.json",
+      "bytes": 29258,
+      "sha256": "4c46518caafec5dfdeb532bc7f2d6a2aee31ea40fd956bfe6ea0d88af016aad7"
+    },
+    {
+      "file": "ro-040cbc2a.json",
+      "bytes": 31450,
+      "sha256": "040cbc2a524c8a36912e67eaeca4173d816f05484d4c3940340ffe7419aa9484"
+    },
+    {
+      "file": "ru-86512846.json",
+      "bytes": 45826,
+      "sha256": "86512846a6259c5a4154e847beff0a03c424c501c26586728bf2bd4e4ce8ea2b"
+    },
+    {
+      "file": "si-2d6161b0.json",
+      "bytes": 56598,
+      "sha256": "2d6161b0d229f1f82de42bdac66d48ff84b0a4a7d5a8e7b59e8beccbb64597e0"
+    },
+    {
+      "file": "sk-f786cce3.json",
+      "bytes": 29594,
+      "sha256": "f786cce38eddab106b67b4c2b918e1ef8dc3b44c4d4683694a2ebe3208633c40"
+    },
+    {
+      "file": "sl-75098947.json",
+      "bytes": 29465,
+      "sha256": "750989470e7da102d6677e67cd9bac8aefd53ccec2075cda894a000b237d4986"
+    },
+    {
+      "file": "sq-79afa7fd.json",
+      "bytes": 29890,
+      "sha256": "79afa7fdbf6ab109892fe912f5a40eabd1637eea342ff2d09395857678ade857"
+    },
+    {
+      "file": "sr-db87806b.json",
+      "bytes": 44828,
+      "sha256": "db87806babe2a423262bc902d9458b44ef82a568beaec1ba4974675fc47e85f6"
+    },
+    {
+      "file": "sv-dab78612.json",
+      "bytes": 28862,
+      "sha256": "dab78612d80a1647b97aa554236a98c5d3986f1f31bee8d4d753f85337afc2f6"
+    },
+    {
+      "file": "sw-c6eef643.json",
+      "bytes": 28409,
+      "sha256": "c6eef6432c13c9a3866552d59960651bea69506e83b6f41eafb987e940bdec1e"
+    },
+    {
+      "file": "ta-838a7097.json",
+      "bytes": 67326,
+      "sha256": "838a709709114372193aa8c4302d8448ea33d9855e14e3671a120abe86697ed9"
+    },
+    {
+      "file": "te-3eaa703e.json",
+      "bytes": 59889,
+      "sha256": "3eaa703e1e5eaef10db997e8fcb22ea37cea94dc2d7a7047536bb21ef1dde720"
+    },
+    {
+      "file": "th-530c3a92.json",
+      "bytes": 54774,
+      "sha256": "530c3a921e2662068fb64654a285ec6ccf538182a27667efbcc48c406cb3351a"
+    },
+    {
+      "file": "tr-c3858b02.json",
+      "bytes": 29740,
+      "sha256": "c3858b02c27d06f84ed6b5bf88fa42f1569b3ddfc23095dc1625d619aace91e9"
+    },
+    {
+      "file": "ug-4a248f85.json",
+      "bytes": 44450,
+      "sha256": "4a248f858299e5d99cb8c0649ce14775d80379fddbb2e69a387a272d5406494c"
+    },
+    {
+      "file": "uk-25d42dd9.json",
+      "bytes": 44969,
+      "sha256": "25d42dd9708d1983f31034ce9c19883dbc2f7332c301d6f98c5217988b110446"
+    },
+    {
+      "file": "ur-c79e2628.json",
+      "bytes": 41267,
+      "sha256": "c79e26280b51ec2f8a30c5119a391c48a0390089642868e1b69e3e61d8d8e249"
+    },
+    {
+      "file": "uz-d2f9d718.json",
+      "bytes": 29793,
+      "sha256": "d2f9d71800bba141f76b43de4f2e941d30ab052ad30d807f53c7e1f1b1615f99"
+    },
+    {
+      "file": "vi-48179e58.json",
+      "bytes": 33147,
+      "sha256": "48179e582db887c96efc7248f01316fe136c2d0bddfa29aa499978ff00842517"
+    },
+    {
+      "file": "zh-209c2142.json",
+      "bytes": 26581,
+      "sha256": "209c2142d926323d82cdb84c39ba31d4cd335dbb2bcab639431dccc2b74c2d0b"
+    },
+    {
+      "file": "zh-Hant-6baa2ab8.json",
+      "bytes": 26879,
+      "sha256": "6baa2ab888ac59c51f9e33b8fcbe36fb09b119e78277134a8210e6d2d12a8309"
+    },
+    {
+      "file": "zu-6daf72d5.json",
+      "bytes": 30155,
+      "sha256": "6daf72d5d9b826c6a8ffb96b931f13bc29583b6dcba4837c410c887edec668ac"
+    }
+  ]
+}

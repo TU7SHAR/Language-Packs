@@ -1,0 +1,153 @@
+{
+  "atMost": [
+    "value"
+  ],
+  "atLeast": [
+    "value"
+  ],
+  "targetSummary": [
+    "bytes"
+  ],
+  "dimensionsReduced": [
+    "dims"
+  ],
+  "failTooLarge": [
+    "dims",
+    "limit"
+  ],
+  "failPngTooLarge": [
+    "dims",
+    "limit"
+  ],
+  "closestResult": [
+    "size"
+  ],
+  "cropLockedToOutput": [
+    "dims"
+  ],
+  "cropSize": [
+    "dims"
+  ],
+  "sizeUnconstrained": [
+    "dims"
+  ],
+  "sourceFormat": [
+    "format"
+  ],
+  "presetsCorrupt": [
+    "count"
+  ],
+  "deletePresetTitle": [
+    "name"
+  ],
+  "clearedTemp": [
+    "size"
+  ],
+  "version": [
+    "version"
+  ],
+  "pdfPages": [
+    "count"
+  ],
+  "pdfPageFrom": [
+    "doc",
+    "page"
+  ],
+  "pdfPhotoPage": [
+    "size"
+  ],
+  "pdfPageNumber": [
+    "number"
+  ],
+  "pdfFailTooLarge": [
+    "closest",
+    "limit"
+  ],
+  "pdfRasterized": [
+    "dpi"
+  ],
+  "pdfSavedAs": [
+    "location",
+    "name"
+  ],
+  "pdfImagesSaved": [
+    "count",
+    "location"
+  ],
+  "batchPhotos": [
+    "count"
+  ],
+  "batchRun": [
+    "count"
+  ],
+  "batchProgress": [
+    "current",
+    "total"
+  ],
+  "batchReady": [
+    "done",
+    "total"
+  ],
+  "batchSomeFailed": [
+    "count"
+  ],
+  "batchFailTooLarge": [
+    "closest",
+    "limit"
+  ],
+  "shapeRatio": [
+    "ratio"
+  ],
+  "shapeBetween": [
+    "max",
+    "min"
+  ],
+  "checkAlsoRules": [
+    "rules"
+  ],
+  "presetAsPublished": [
+    "text"
+  ],
+  "presetFrom": [
+    "date",
+    "source"
+  ],
+  "presetMakes": [
+    "size"
+  ],
+  "presetLinkFailed": [
+    "url"
+  ],
+  "passportCopies": [
+    "count"
+  ],
+  "passportPdfNote": [
+    "size"
+  ],
+  "passportReady": [
+    "count",
+    "paper",
+    "size"
+  ],
+  "passportTooSmall": [
+    "size"
+  ],
+  "proBuy": [
+    "price"
+  ],
+  "sharedCompress": [
+    "size"
+  ],
+  "sharedOpenTitle": [
+    "count"
+  ],
+  "languageDownloadSize": [
+    "size"
+  ],
+  "languageOfferTitle": [
+    "language"
+  ],
+  "languageOfferBody": [
+    "size"
+  ]
+}
